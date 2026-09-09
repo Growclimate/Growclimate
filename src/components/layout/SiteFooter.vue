@@ -15,7 +15,7 @@
           <!-- Social Links -->
           <div class="flex items-center space-x-3">
             <a
-              href="https://www.facebook.com/GrowClimateOfficial"
+              href="https://www.facebook.com/profile.php?id=61594063148716"
               target="_blank"
               rel="noopener noreferrer"
               class="w-9 h-9 rounded-full bg-gray-800 hover:bg-brand-600 flex items-center justify-center transition-colors"
