@@ -43,6 +43,7 @@ export default defineConfig({
       '/blog/vertical-farming-humidity',
       '/blog/r290-refrigerant-guide',
       '/blog/energy-saving-dehumidification',
+      '/blog/winter-strawberry-greenhouse-climate-control',
       '/about',
       '/contact',
     ],
