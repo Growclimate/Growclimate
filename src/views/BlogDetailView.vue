@@ -1105,13 +1105,13 @@ const allPosts = {
     category: 'Crop Science',
     date: 'December 27, 2026',
     readTime: 11,
-    image: '/images/blog/winter-strawberry-greenhouse-climate-control.jpg',
+    image: '/images/blog/winter-strawberry-glasshouse-exterior.jpg',
     excerpt: 'Research-backed temperature, RH and VPD targets for winter strawberry greenhouses, plus practical condensation and dehumidification strategies.',
     keywords: 'winter strawberry greenhouse climate control, strawberry greenhouse temperature, strawberry greenhouse humidity, strawberry greenhouse VPD, greenhouse dehumidification, greenhouse humidity control, how to prevent condensation in a strawberry greenhouse, botrytis control strawberry greenhouse, winter greenhouse humidity problems',
     content: `
       <p class="text-gray-700 mb-4">Flowering, fruit set and harvest continue through winter while the greenhouse stays closed to conserve heat. An active crop in a sealed envelope makes <strong>winter strawberry greenhouse climate control</strong> a balancing act between retaining warmth and removing moisture. This guide summarises research-backed temperature, relative humidity and VPD targets, explains why winter humidity rises, and shows how heating, ventilation, irrigation and dehumidification work together. For broader background, see our <a href="/blog/ultimate-guide-greenhouse-grow-room-humidity-control" class="text-brand-600 hover:text-brand-700 underline">greenhouse humidity control fundamentals</a>.</p>
       <figure class="my-8">
-        <img src="/images/blog/winter-strawberry-greenhouse-climate-control.jpg" alt="Modern European multi-span glass greenhouse with elevated strawberry troughs in winter sunlight" class="w-full rounded-xl" loading="lazy" />
+        <img src="/images/blog/winter-strawberry-glasshouse-exterior.jpg" alt="Modern European multi-span glass greenhouse with elevated strawberry troughs in winter sunlight" class="w-full rounded-xl" loading="lazy" />
           <figcaption class="text-center text-sm text-gray-500 mt-2">Keeping a productive crop warm while excess moisture escapes is the central winter challenge.</figcaption>
       </figure>
       <h2 class="text-2xl font-bold text-dark-900 mt-8 mb-4">Why Winter Climate Control Matters for Greenhouse Strawberries</h2>
@@ -1131,7 +1131,7 @@ const allPosts = {
       </div>
       <p class="text-gray-700 mb-4">Cooler nights generally increase fruit size and sweetness, while nights above 16–18°C (60–65°F) are associated with higher acidity; dropping night temperature too far without daytime compensation lowers the 24-hour average and slows growth.</p>
       <figure class="my-8">
-        <img src="/images/blog/strawberry-greenhouse-flowering-temperature.jpg" alt="Strawberry plants flowering and fruiting in elevated troughs inside a large European glass greenhouse" class="w-full rounded-xl" loading="lazy" />
+        <img src="/images/blog/winter-strawberry-glasshouse-flowering.jpg" alt="Strawberry plants flowering and fruiting in elevated troughs inside a large European glass greenhouse" class="w-full rounded-xl" loading="lazy" />
           <figcaption class="text-center text-sm text-gray-500 mt-2">Flowering is one of the most temperature-sensitive stages in winter strawberry production.</figcaption>
       </figure>
       <h3 class="text-xl font-bold text-dark-900 mt-6 mb-3">Flowering, Fruiting and Cultivar Differences</h3>

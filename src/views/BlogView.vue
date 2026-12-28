@@ -95,7 +95,7 @@ const posts = [
     title: 'Winter Strawberry Greenhouse Climate Control',
     category: 'Crop Science',
     date: 'December 27, 2026',
-    image: '/images/blog/winter-strawberry-greenhouse-climate-control.jpg',
+    image: '/images/blog/winter-strawberry-glasshouse-exterior.jpg',
     excerpt: 'Research-backed temperature, RH and VPD targets for winter strawberry greenhouses, plus practical condensation and dehumidification strategies.'
   },
   {
