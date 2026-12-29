@@ -150,7 +150,7 @@ const posts = [
     title: 'Desiccant vs Compressor Dehumidifiers: How to Choose',
     category: 'Equipment Guide',
     date: 'May 15, 2026',
-    image: 'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=600&q=80',
+    image: '/images/blog/desiccant-vs-compressor-principle-diagram.png',
     excerpt: 'A detailed comparison of sorptive rotor dehumidifiers and compressor-based systems — understanding dew point, ambient temperature, and energy efficiency trade-offs.'
   },
   {

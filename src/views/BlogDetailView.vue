@@ -540,7 +540,7 @@ const allPosts = {
     category: 'Equipment Guide',
     date: 'May 15, 2026',
     readTime: 10,
-    image: 'https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200&q=80',
+    image: '/images/blog/desiccant-vs-compressor-principle-diagram.png',
     excerpt: 'A detailed comparison of sorptive rotor dehumidifiers and compressor-based systems.',
     content: `
       <p class="lead text-xl text-gray-600 mb-6 font-medium">Choosing between desiccant and compressor dehumidification is one of the most consequential equipment decisions for any controlled-environment agriculture facility. The wrong choice means wasted energy, unreliable humidity control, or equipment failure at critical moments.</p>
