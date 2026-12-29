@@ -108,7 +108,7 @@ const applications = [
     emoji: '🍄',
     title: 'Mushroom Cultivation',
     subtitle: 'High humidity mycology climate systems',
-    image: 'https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?w=800&q=80',
+    image: '/images/applications/mushroom-cultivation-grow-room.jpg',
     description: 'Mushrooms require sustained 80–95% RH across all growth phases — from spawn run through fruiting. Our heavy-capacity humidifiers combined with industrial dehumidifiers create a closed-loop humidity system that prevents condensation on walls and substrates while maximizing fruiting body development.',
     products: ['GROW-24D', 'GROW-15D', 'GRO-288L', 'GRO-385L'],
     targets: [
@@ -138,7 +138,7 @@ const applications = [
     emoji: '🥭',
     title: 'Fruit Drying & Agricultural Preservation',
     subtitle: 'Controlled drying for dried fruit and agricultural products',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    image: '/images/applications/fruit-drying-room.jpg',
     description: 'Drying fruits and agricultural products requires precise control of temperature and humidity to achieve optimal moisture content, preserve nutrients, and prevent mold growth. GrowClimate dehumidifiers with integrated heating provide consistent drying conditions across all climates — from tropical mangoes to temperate apples.',
     products: ['GRO-720L', 'GROW-1100M', 'GRO-960L'],
     targets: [
