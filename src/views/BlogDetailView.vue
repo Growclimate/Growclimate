@@ -823,7 +823,7 @@ const allPosts = {
     category: 'Growing Science',
     date: 'April 15, 2026',
     readTime: 8,
-    image: 'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=1200&q=80',
+    image: '/images/blog/vertical-farm-multi-tier-led-racks.jpg',
     excerpt: 'Multi-layer indoor farms face unique humidity challenges. Proven climate control strategies for vertical growing.',
     content: `
       <p class="lead text-xl text-gray-600 mb-6 font-medium">Vertical farming multiplies your growing area — and your climate control challenges. When you stack 5–15 layers of plants in a single room, you\'re not just dealing with more transpiration. You\'re dealing with heat stratification, microclimate variance between racks, and humidity gradients that can differ by 20% RH from top to bottom.</p>
@@ -838,6 +838,10 @@ const allPosts = {
         <li><strong>Middle Zone (Racks 4–8):</strong> Most stable conditions. This is where you want your primary climate sensors. Target VPD of 0.8–1.2 kPa for vegetative crops.</li>
         <li><strong>Top Zone (Racks 9+):</strong> Hottest and driest. May need supplemental humidification from GROW-06D or GROW-09D units with ducted mist distribution.</li>
       </ul>
+      <figure class="my-8">
+        <img src="/images/blog/vertical-farm-zoned-climate-control.jpg" alt="Ceiling-mounted dehumidifier with ducting, humidity sensor and circulation fans serving stacked LED-lit growing racks in a vertical farm" class="w-full rounded-xl" loading="lazy" />
+        <figcaption class="text-sm text-gray-500 mt-2 text-center">Zone-level sensors and ceiling-mounted dehumidification keep humidity uniform across stacked growing tiers.</figcaption>
+      </figure>
 
       <h2 class="text-2xl font-bold text-dark-900 mt-8 mb-4">Equipment Recommendations</h2>
       <p class="text-gray-700 mb-4">For vertical farms, ceiling-mounted dehumidifiers like the <strong>GD-160L through GD-720L</strong> series are ideal — they remove moisture at the top of the room (where it accumulates) while keeping the growing floor completely clear. Pair with GROW-03L or GROW-06D humidifiers at mid and upper levels for zone-specific humidity boosting.</p>

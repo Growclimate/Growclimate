@@ -190,7 +190,7 @@ const posts = [
     title: 'Vertical Farming Humidity: Challenges & Solutions for Multi-Layer Growing',
     category: 'Growing Science',
     date: 'April 15, 2026',
-    image: 'https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?w=600&q=80',
+    image: '/images/blog/vertical-farm-multi-tier-led-racks.jpg',
     excerpt: 'Multi-layer indoor farms face unique humidity challenges — heat stratification, microclimate variance between racks, and high planting density. Discover proven climate control strategies.'
   },
   {

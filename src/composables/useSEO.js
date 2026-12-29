@@ -14,6 +14,8 @@ export function useSEO(options = {}) {
 
   const fullTitle = title.includes('GrowClimate') ? title : `${title} | GrowClimate`
   const safeTitle = fullTitle.length > 60 ? fullTitle.substring(0, 57) + '...' : fullTitle
+  // Social crawlers require an absolute image URL; local /images/... paths must be expanded.
+  const ogImage = image.startsWith('http') ? image : `https://growclimate.com/${image.replace(/^\//, '')}`
 
   useHead({
     title: safeTitle,
@@ -25,7 +27,7 @@ export function useSEO(options = {}) {
       // Open Graph
       { property: 'og:title', content: fullTitle },
       { property: 'og:description', content: description },
-      { property: 'og:image', content: image },
+      { property: 'og:image', content: ogImage },
       { property: 'og:url', content: url },
       { property: 'og:type', content: type },
       { property: 'og:site_name', content: 'GrowClimate' },
@@ -34,7 +36,7 @@ export function useSEO(options = {}) {
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: fullTitle },
       { name: 'twitter:description', content: description },
-      { name: 'twitter:image', content: image },
+      { name: 'twitter:image', content: ogImage },
       { name: 'twitter:site', content: '@GrowClimate' },
       // Article specific
       ...(publishedTime ? [{ property: 'article:published_time', content: publishedTime }] : []),
