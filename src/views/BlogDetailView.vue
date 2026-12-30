@@ -756,7 +756,7 @@ const allPosts = {
     category: 'Agricultural Applications',
     date: 'May 5, 2026',
     readTime: 8,
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80',
+    image: '/images/applications/fruit-drying-room.jpg',
     excerpt: 'How modern dehumidification technology preserves nutrients and prevents spoilage in fruit drying operations.',
     content: `
       <p class="lead text-xl text-gray-600 mb-6 font-medium">Dried fruit is a $12 billion global market, and quality differentiation comes down to one thing: how well you control the drying environment. Too fast and the fruit case-hardens — dry outside, wet inside. Too slow and mold or fermentation destroys the batch. Precision climate control is the difference between premium export-grade product and livestock feed.</p>
@@ -775,7 +775,7 @@ const allPosts = {
     category: 'Technical',
     date: 'April 28, 2026',
     readTime: 7,
-    image: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1200&q=80',
+    image: '/images/home/case-nordic-seed-vault.jpg',
     excerpt: 'How seed banks maintain seeds viable for 50+ years through precise temperature and humidity control.',
     content: `
       <p class="lead text-xl text-gray-600 mb-6 font-medium">Seeds are living embryos in suspended animation. Keep them at the right temperature and humidity, and they can remain viable for decades — even centuries. Get it wrong, and germination rates plummet within months. The science of seed storage is fundamentally about controlling two variables: temperature and relative humidity.</p>
@@ -853,7 +853,7 @@ const allPosts = {
     category: 'Sustainability',
     date: 'April 8, 2026',
     readTime: 6,
-    image: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=1200&q=80',
+    image: '/images/home/home-why-growclimate-greenhouse-engineering.jpg',
     excerpt: 'R290 (propane) refrigerant has GWP of 3 — 675× lower than R410A. Why growers are switching.',
     content: `
       <p class="lead text-xl text-gray-600 mb-6 font-medium">The refrigerant inside your dehumidifier matters — for regulatory compliance, for energy costs, and for your environmental footprint. R290 (propane) is rapidly becoming the standard for greenhouse climate equipment in Europe and North America. Here\'s why.</p>

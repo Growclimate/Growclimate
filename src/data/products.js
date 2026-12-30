@@ -7,7 +7,7 @@ export const productCategories = [
     name: 'Dehumidifiers',
     shortName: 'Dehumidifiers',
     description: 'From compact residential units to heavy-duty industrial systems, our dehumidifiers maintain precise humidity for every growing environment.',
-    coverImage: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    coverImage: '/images/products/floor-standing-dehumidifier.png',
     icon: 'humidity',
     applications: ['Greenhouse', 'Mushroom Farm', 'Indoor Grow Room', 'Seed Storage']
   },
@@ -209,7 +209,7 @@ export const applicationCases = [
     challenge: 'A 2-hectare glasshouse producing vine tomatoes year-round needed precise humidity control across 8 climate zones. Night RH spikes above 90% were causing Botrytis outbreaks, reducing Grade-A yield by 15%.',
     solution: 'Deployed 4 GRO-385L floor-standing dehumidifiers with 6 GROW-12D humidifiers in a zoned cascade configuration. Full Modbus integration with the existing Priva climate computer for automated day/night RH setpoint management.',
     result: 'Botrytis incidence reduced to below 2%, Grade-A yield increased 28%. Energy consumption for dehumidification dropped 22% vs previous compressor units thanks to variable-speed control.',
-    image: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&q=80',
+    image: '/images/home/case-dutch-tomato-greenhouse.jpg',
     industry: 'Greenhouse Vegetables'
   },
   {
@@ -220,7 +220,7 @@ export const applicationCases = [
     challenge: 'A 4,500m² indoor cannabis cultivation facility required strict humidity control across flowering rooms (45-50% RH), vegetative rooms (60-65% RH), and drying rooms (50-55% RH). Existing compressor-based units couldn\'t maintain setpoints during peak summer heat.',
     solution: 'Installed 8 GD-240L ceiling-mounted dehumidifiers across flowering and veg zones, and 2 GRO-720L floor-standing units for the post-harvest drying facility. All units integrated into the facility\'s TrolMaster Hydro-X Pro control system via Modbus RS485.',
     result: 'RH maintained within ±3% of target across all zones year-round. Drying cycle time reduced by 1.5 days. Zero crop loss due to humidity-related mold in 18 months of operation.',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    image: '/images/home/case-cannabis-grow-room.jpg',
     industry: 'Cannabis Cultivation'
   },
   {
@@ -231,7 +231,7 @@ export const applicationCases = [
     challenge: 'A national germplasm bank storing 150,000 seed accessions required ultra-low humidity (20-25% RH) at 4°C in their long-term storage vaults. Standard compressor dehumidifiers failed at low temperatures, causing frost buildup and unreliable humidity control.',
     solution: 'Implemented 3 GROW-1100M desiccant dehumidifiers for the main vault, with 4 GROW-580 units for the processing and packaging areas. The desiccant rotor technology operates effectively at sub-ambient temperatures where compressor units cannot function.',
     result: 'RH maintained at 22% ±2% in main vaults. Zero frost-related equipment failures in 3 years. Seed viability testing confirmed germination rates unchanged after 24 months — meeting ISTA (International Seed Testing Association) standards.',
-    image: 'https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=80',
+    image: '/images/home/case-nordic-seed-vault.jpg',
     industry: 'Seed Banking'
   }
 ]

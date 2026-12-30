@@ -71,8 +71,8 @@
           <div class="relative">
             <div class="bg-gradient-to-br from-brand-50 to-brand-100 rounded-3xl p-8 lg:p-12">
               <img
-                src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=800&q=80"
-                alt="Greenhouse climate control"
+                src="/images/home/home-why-growclimate-greenhouse-engineering.jpg"
+                alt="Modern commercial glass greenhouse with climate control ducting and precision-grown crops"
                 class="rounded-2xl shadow-lg w-full"
                 loading="lazy"
               />

@@ -166,7 +166,7 @@ const posts = [
     title: 'The Science of Fruit Drying: Controlled Climate for Premium Quality',
     category: 'Agricultural Applications',
     date: 'May 5, 2026',
-    image: 'https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=600&q=80',
+    image: '/images/applications/fruit-drying-room.jpg',
     excerpt: 'Drying fruits and agricultural products needs precise temperature and humidity control. Learn how modern dehumidification technology preserves nutrients and prevents spoilage.'
   },
   {
@@ -174,7 +174,7 @@ const posts = [
     title: 'Seed Storage Science: Maintaining Viability for Decades',
     category: 'Technical',
     date: 'April 28, 2026',
-    image: 'https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&q=80',
+    image: '/images/home/case-nordic-seed-vault.jpg',
     excerpt: 'Seed banks maintain seeds viable for 50+ years through precise temperature and humidity control. Here\'s the science and equipment behind long-term seed preservation.'
   },
   {
@@ -198,7 +198,7 @@ const posts = [
     title: 'Why R290 Is the Future of Greenhouse Dehumidification',
     category: 'Sustainability',
     date: 'April 8, 2026',
-    image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=600&q=80',
+    image: '/images/home/home-why-growclimate-greenhouse-engineering.jpg',
     excerpt: 'R290 (propane) refrigerant has a GWP of just 3 — 675× lower than R410A. Learn why European and North American growers are switching to R290 dehumidifiers for compliance and performance.'
   },
   {
