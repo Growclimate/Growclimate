@@ -44,6 +44,7 @@ export default defineConfig({
       '/blog/r290-refrigerant-guide',
       '/blog/energy-saving-dehumidification',
       '/blog/winter-strawberry-greenhouse-climate-control',
+      '/blog/cannabis-seedling-stage-climate-control',
       '/about',
       '/contact',
     ],

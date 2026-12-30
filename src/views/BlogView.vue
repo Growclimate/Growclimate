@@ -91,6 +91,14 @@ const featured = {
 
 const posts = [
   {
+    slug: 'cannabis-seedling-stage-climate-control',
+    title: 'Cannabis Seedling Stage Climate Control',
+    category: 'Crop Science',
+    date: 'December 30, 2026',
+    image: '/images/blog/ai-cannabis-seedlings-propagation-bay.jpg',
+    excerpt: 'Research-backed temperature, humidity, VPD and airflow targets for the cannabis seedling and clone stage, plus damping-off prevention and hardening off.'
+  },
+  {
     slug: 'winter-strawberry-greenhouse-climate-control',
     title: 'Winter Strawberry Greenhouse Climate Control',
     category: 'Crop Science',
